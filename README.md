@@ -22,4 +22,5 @@ Python · SQL · R · JavaScript · pandas · scikit-learn · LangGraph · FinBE
 ## Contact
 
 - Email: robin1967@unist.ac.kr
+- LinkedIn: [linkedin.com/in/robinkim0221](https://www.linkedin.com/in/robinkim0221/)
 - CV: [HyeongJun_Kim_CV.pdf](HyeongJun_Kim_CV.pdf)
