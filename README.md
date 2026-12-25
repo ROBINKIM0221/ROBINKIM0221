@@ -1,8 +1,17 @@
+<div align="center">
+
 # HyeongJun Kim
 
-**I find business problems and solve them with data- and AI-driven services — from planning to a working product.**
+**I find business problems and solve them with data- and AI-driven services, from planning to a working product.**
 
 Business Administration & Industrial Engineering (double major) @ UNIST · Ulsan, Korea
+
+<a href="https://www.linkedin.com/in/robinkim0221/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:robin1967@unist.ac.kr"><img src="https://img.shields.io/badge/Email-robin1967@unist.ac.kr-555555?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="HyeongJun_Kim_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-B31B1B?style=flat-square" alt="CV"></a>
+<a href="https://wsb.wharton.upenn.edu/one-step-past-the-box-score-pitcher-safety-signals-the-official-record-leaves-out-from-korean-high-school-scoresheets-to-statcast/"><img src="https://img.shields.io/badge/Wharton-paper_published-011F5B?style=flat-square" alt="Wharton"></a>
+
+</div>
 
 ## Research & Projects
 
@@ -86,10 +95,5 @@ Business Administration & Industrial Engineering (double major) @ UNIST · Ulsan
 
 ## Skills
 
-Python · SQL · R · JavaScript · pandas · scikit-learn · LangGraph · FinBERT · FastAPI · Streamlit · GitHub Actions
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"> <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit--learn"> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph"> <img src="https://img.shields.io/badge/FinBERT-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="FinBERT"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
 
-## Contact
-
-- Email: robin1967@unist.ac.kr
-- LinkedIn: [linkedin.com/in/robinkim0221](https://www.linkedin.com/in/robinkim0221/)
-- CV: [HyeongJun_Kim_CV.pdf](HyeongJun_Kim_CV.pdf)
