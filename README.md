@@ -10,6 +10,7 @@ Business Administration & Industrial Engineering (double major) @ UNIST · Ulsan
 <a href="mailto:robin1967@unist.ac.kr"><img src="https://img.shields.io/badge/Email-robin1967@unist.ac.kr-555555?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="HyeongJun_Kim_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-B31B1B?style=flat-square" alt="CV"></a>
 <a href="https://wsb.wharton.upenn.edu/one-step-past-the-box-score-pitcher-safety-signals-the-official-record-leaves-out-from-korean-high-school-scoresheets-to-statcast/"><img src="https://img.shields.io/badge/Wharton-paper_published-011F5B?style=flat-square" alt="Wharton"></a>
+<img src="https://komarev.com/ghpvc/?username=ROBINKIM0221&label=Profile+views&color=0e75b6&style=flat-square" alt="Profile views">
 
 </div>
 
